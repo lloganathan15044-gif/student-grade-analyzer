@@ -1,0 +1,6 @@
+name,roll_no,marks,total,average,grade,status
+vishal,101,"{""Mathematics"": 89.0, ""Physics"": 67.0, ""Computer Science"": 89.0, ""English"": 78.0, ""Chemistry"": 67.0}",390.0,78.0,B,PASS
+bhuvi,102,"{""Mathematics"": 78.0, ""Physics"": 90.0, ""Computer Science"": 56.0, ""English"": 78.0, ""Chemistry"": 99.0}",401.0,80.2,A,PASS
+ganesh,103,"{""Mathematics"": 89.0, ""Physics"": 89.0, ""Computer Science"": 78.0, ""English"": 89.0, ""Chemistry"": 90.0}",435.0,87.0,A,PASS
+arun,105,"{""Mathematics"": 78.0, ""Physics"": 5.0, ""Computer Science"": 56.0, ""English"": 24.0, ""Chemistry"": 34.0}",197.0,39.4,F,FAIL
+athi,104,"{""Mathematics"": 78.0, ""Physics"": 67.0, ""Computer Science"": 45.0, ""English"": 67.0, ""Chemistry"": 56.0}",313.0,62.6,C,PASS
